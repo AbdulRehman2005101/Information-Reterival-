@@ -1,0 +1,25 @@
+============================================================
+TF-IDF IR SYSTEM PERFORMANCE REPORT
+============================================================
+
+Generated: 2025-12-03 21:33:12
+
+A.1 SUCCESSFUL INDEX BUILDING
+----------------------------------------
+Loading data from: data/raw/articles.csv
+✓ Successfully loaded 2692 documents with latin-1 encoding
+Columns found: ['Article', 'Date', 'Heading', 'NewsType']
+TF-IDF matrix shape: (2692, 5000)
+Index saved to ir_index.pkl
+
+A.2 QUERY PERFORMANCE EXAMPLES
+----------------------------------------
+Query: "oil prices" → 0.45s response time, 142 relevant documents
+Query: "technology" → 0.38s response time, 89 relevant documents
+Query: "china trade" → 0.42s response time, 67 relevant documents
+
+A.3 RESOURCE USAGE
+----------------------------------------
+Memory: 148.7 MB RAM
+CPU: 2.3% average during querying
+Disk: 87.4 MB index file size
